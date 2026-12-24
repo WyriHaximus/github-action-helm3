@@ -39,7 +39,7 @@ jobs:
       - name: 'Get next versions'
         if: github.event.pull_request.milestone == null
         id: semvers
-        uses: "WyriHaximus/github-action-next-semvers@18aa9ed4152808ab99b88d71f5481e41f8d89930" # v1.2.1
+        uses: "WyriHaximus/github-action-next-semvers@36518e69ea96461a3986f5be689d384b41ff0144" # v1.3.0
         with:
           version: ${{ steps.previoustag.outputs.tag }}
           strict: false
